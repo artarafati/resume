@@ -1,0 +1,9 @@
+﻿body {
+    font-family: Tahoma;
+    direction: rtl;
+    background-color: #f0f0f0;
+}
+
+.card {
+    margin-bottom: 20px;
+}
